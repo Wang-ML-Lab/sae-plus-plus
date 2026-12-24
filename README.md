@@ -40,6 +40,20 @@ The figure compares hierarchical SAE designs:
 <img src="fig/fig1_overview.png" alt="Hierarchical SAE designs: Matryoshka, stacked, and SAE++" width="95%"/>
 </p>
 
+### How SAE++ Works
+
+The animation below illustrates the **end-to-end training** of SAE++.
+The Level-2 SAE takes the learned Level-1 decoder weights as input
+to discover higher-level concepts. Meanwhile, gradients from the
+Level-2 objective flow back to the Level-1 decoder, helping it learn
+better fine-grained concepts.
+
+<p align="center">
+  <img src="fig/SAE_Plus_Plus_Figure_1c.gif"
+       alt="SAE++ end-to-end training and hierarchical concept learning"
+       width="95%"/>
+</p>
+
 ## Multi-Level Concepts
 SAE++ groups related Level-1 concepts under a coherent Level-2 concept, e.g.
 *Truck* and *Jeep* under *Vehicle*, and *Pinwheels* and *Waterwheels* under
