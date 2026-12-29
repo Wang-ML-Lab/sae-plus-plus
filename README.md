@@ -1,6 +1,7 @@
 # SAE++: Cascaded Sparse Autoencoders Learn Multi-Level Visual Concepts in Multimodal LLMs
 
 [![arXiv](https://img.shields.io/badge/arXiv-2606.16193-b31b1b.svg)](https://arxiv.org/abs/2606.16193)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-00897B.svg)](https://wang-ml-lab.github.io/sae-plus-plus/)
 [![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-4b44ce.svg)](#citation)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![🤗 Checkpoint](https://img.shields.io/badge/🤗%20Hugging%20Face-Checkpoint-blue)](https://huggingface.co/YusongZhao666/csae-ckpt)
