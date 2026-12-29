@@ -6,6 +6,9 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![🤗 Checkpoint](https://img.shields.io/badge/🤗%20Hugging%20Face-Checkpoint-blue)](https://huggingface.co/YusongZhao666/csae-ckpt)
 
+> **[Try the interactive SAE++ demo](https://wang-ml-lab.github.io/sae-plus-plus/)**  
+> Explore visual concept hierarchies, compare SAE++ with Matryoshka SAE, and [see how steering changes Qwen3-VL captions](https://wang-ml-lab.github.io/sae-plus-plus/#steering). No installation or GPU required.
+
 This is the official implementation of the NeurIPS 2026 paper:
 
 **[SAE++: Cascaded Sparse Autoencoders Learn Multi-Level Visual Concepts in Multimodal LLMs](https://arxiv.org/abs/2606.16193)**
